@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Для планшетов (ширина экрана ≥ 600dp) -->
+    <item name="layout_mission_create" type="layout">@layout/fragment_mission_create</item>
+    
+    <!-- Альтернативно, можно создать отдельный layout файл для планшетов -->
+</resources>

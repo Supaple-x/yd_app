@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="#FAF8F8"
+    tools:context=".control.ControlPanelFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/idControlPanelFr"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent">
+
+        <ImageButton
+            android:id="@+id/btnGeneralSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a10"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btnMissionFlyPause"
+            app:layout_constraintTop_toBottomOf="@+id/btnCopterSearch" />
+
+        <ImageButton
+            android:id="@+id/btnMissionFlyPause"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a65"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnColorSettings"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnCopterSearch" />
+
+        <ImageButton
+            android:id="@+id/btnMororOut"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a361"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnManualFly"
+            app:layout_constraintStart_toEndOf="@+id/btnColorSettings"
+            app:layout_constraintTop_toBottomOf="@+id/btnTakeOffOn" />
+
+        <ImageButton
+            android:id="@+id/btnManualFly"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a44"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btnMororOut"
+            app:layout_constraintTop_toBottomOf="@+id/btnGPSOffOn" />
+
+        <ImageButton
+            android:id="@+id/btnColorSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginBottom="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnMororOut"
+            app:layout_constraintStart_toEndOf="@+id/btnGeneralSettings"
+            app:layout_constraintTop_toBottomOf="@+id/btnFlyPoint" />
+
+        <ImageButton
+            android:id="@+id/btnTakeOffOn"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a30"
+            app:layout_constraintBottom_toTopOf="@+id/btnMororOut"
+            app:layout_constraintEnd_toStartOf="@+id/btnGPSOffOn"
+            app:layout_constraintStart_toEndOf="@+id/btnFlyPoint"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnGPSOffOn"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a15"
+            app:layout_constraintBottom_toTopOf="@+id/btnManualFly"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btnOperatorGoing"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnOperatorGoing"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:background="#FFFFFF"
+            android:src="@android:drawable/sym_action_call"
+            android:visibility="gone"
+            app:layout_constraintStart_toEndOf="@+id/btnTakeOffOn"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnFlyPoint"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a34"
+            app:layout_constraintBottom_toTopOf="@+id/btnColorSettings"
+            app:layout_constraintEnd_toStartOf="@+id/btnTakeOffOn"
+            app:layout_constraintStart_toEndOf="@+id/btnCopterSearch"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnCopterSearch"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a3"
+            app:layout_constraintBottom_toTopOf="@+id/btnMissionFlyPause"
+            app:layout_constraintEnd_toStartOf="@+id/btnFlyPoint"
+            app:layout_constraintStart_toEndOf="@+id/btnJoy"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnJoy"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="2dp"
+            android:background="#FFFFFF"
+            android:src="@mipmap/a1"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

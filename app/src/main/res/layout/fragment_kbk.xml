@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:tag="kbk_tag"
+    tools:context=".ui.kbk.KBK_Fragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/idCL"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="#D1B0B0">
+
+        <ImageButton
+            android:id="@+id/kbkFrClosed"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="2dp"
+            android:backgroundTint="#FFFFFF"
+            android:src="@mipmap/a29"
+            app:layout_constraintEnd_toStartOf="@+id/btnUp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtDataKBK"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="2dp"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/checkBoxKbk"
+            app:layout_constraintTop_toBottomOf="@+id/btnDown" />
+
+        <ImageButton
+            android:id="@+id/btnUp"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="2dp"
+            android:backgroundTint="#FFFFFF"
+            android:src="@mipmap/c65"
+            app:layout_constraintEnd_toStartOf="@+id/btnStop"
+            app:layout_constraintStart_toEndOf="@+id/kbkFrClosed"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnDown"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="2dp"
+            android:backgroundTint="#FFFFFF"
+            android:src="@mipmap/c64"
+            app:layout_constraintEnd_toStartOf="@+id/btnKBK_OnOff_Id"
+            app:layout_constraintStart_toEndOf="@+id/btnStop"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtDataWinch"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/stopwatchTextView"
+            app:layout_constraintTop_toTopOf="@+id/stopwatchTextView" />
+
+        <TextView
+            android:id="@+id/stopwatchTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtWarn" />
+
+        <CheckBox
+            android:id="@+id/checkBoxKbk"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginStart="2dp"
+            app:layout_constraintBottom_toBottomOf="@+id/txtDataKBK"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/txtDataKBK" />
+
+        <ImageButton
+            android:id="@+id/btnStop"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="2dp"
+            android:backgroundTint="#F8FFFFFF"
+            android:src="@mipmap/c67"
+            app:layout_constraintEnd_toStartOf="@+id/btnDown"
+            app:layout_constraintStart_toEndOf="@+id/btnUp"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnKBK_OnOff_Id"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:backgroundTint="#FFFFFF"
+            android:src="@mipmap/c68"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/btnDown"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <CheckBox
+            android:id="@+id/chBoxVel5b0"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="5.0"
+            android:textSize="20sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/chBoxVel5b1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtDataWinch" />
+
+        <CheckBox
+            android:id="@+id/chBoxVel5b1"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:gravity="center"
+            android:text="5.1"
+            android:textSize="20sp"
+            app:layout_constraintBottom_toBottomOf="@+id/chBoxVel5b0"
+            app:layout_constraintEnd_toStartOf="@+id/chBoxVel5b5"
+            app:layout_constraintStart_toEndOf="@+id/chBoxVel5b0"
+            app:layout_constraintTop_toTopOf="@+id/chBoxVel5b0" />
+
+        <CheckBox
+            android:id="@+id/chBoxVel5b5"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="5.5"
+            android:textSize="20sp"
+            app:layout_constraintBottom_toBottomOf="@+id/chBoxVel5b1"
+            app:layout_constraintEnd_toStartOf="@+id/editTextInput2"
+            app:layout_constraintStart_toEndOf="@+id/chBoxVel5b1"
+            app:layout_constraintTop_toTopOf="@+id/chBoxVel5b1" />
+
+        <EditText
+            android:id="@+id/editTextInput2"
+            android:layout_width="64dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:layout_marginEnd="2dp"
+            android:imeOptions="actionDone"
+            android:inputType="number"
+            android:maxLines="1"
+            android:textAlignment="center"
+            android:textColor="@android:color/black"
+            app:layout_constraintBottom_toBottomOf="@+id/chBoxVel5b5"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/chBoxVel5b5"
+            app:layout_constraintTop_toTopOf="@+id/chBoxVel5b5" />
+
+        <TextView
+            android:id="@+id/txtCount5bit"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="00"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/txtWarn"
+            app:layout_constraintStart_toEndOf="@+id/txtGraf"
+            app:layout_constraintTop_toBottomOf="@+id/txtDataKBK" />
+
+        <TextView
+            android:id="@+id/txtWarn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/txtCount5bit"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/txtCount5bit"
+            app:layout_constraintTop_toTopOf="@+id/txtCount5bit" />
+
+        <TextView
+            android:id="@+id/txtGraf"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="00"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/txtCount5bit"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtDataKBK" />
+
+        <!-- Для скрытия клавиатуры по Enter -->
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

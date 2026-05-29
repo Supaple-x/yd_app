@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="6dp">
+
+    <!-- Point number -->
+    <TextView
+        android:id="@+id/textViewIndex"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:gravity="center"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Point type -->
+    <TextView
+        android:id="@+id/textViewType"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="24sp" />
+
+    <!-- Altitude -->
+    <TextView
+        android:id="@+id/textViewAltitude"
+        android:layout_width="60dp"
+        android:layout_height="30dp"
+        android:textSize="24sp" />
+
+    <!-- Speed -->
+
+    <TextView
+        android:id="@+id/textViewSpeedH"
+        android:layout_width="60dp"
+        android:layout_height="30dp"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/textViewSpeedV"
+        android:layout_width="60dp"
+        android:layout_height="30dp"
+        android:textSize="24sp" />
+    <!-- Delay time -->
+
+    <TextView
+        android:id="@+id/textViewDelay"
+        android:layout_width="60dp"
+        android:layout_height="30dp"
+        android:textSize="24sp" />
+
+    <!-- Photo indicator -->
+    <TextView
+        android:id="@+id/textViewPhoto"
+        android:layout_width="50dp"
+        android:layout_height="30dp"
+        android:layout_weight="1"
+        android:gravity="left"
+        android:textSize="24sp" />
+
+</LinearLayout>

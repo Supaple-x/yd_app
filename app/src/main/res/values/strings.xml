@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">AstaCopter</string>
+    <string name="open_drawer">Open</string>
+    <string name="close_drawer">Close</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Домой</string>
+    <string name="menu_geooperator">Геооператор</string>
+    <string name="menu_navigation_network">Навигационная сеть</string>
+    <string name="menu_gunner">Наводчик</string>
+    <string name="menu_map_redaction">Редактор карты</string>
+    <string name="menu_object">Объекты</string>
+    <string name="menu_mission">Миссия</string>
+    <string name="menu_wifi">WiFi</string>
+    <string name="menu_bluetooth">Bluetooth</string>
+    <string name="menu_usb">USB</string>
+    <string name="menu_kbk">КБК</string>
+    <string name="menu_gbl">GBL</string>
+    <string name="menu_video">Камера</string>
+    <string name="menu_mapD">Карта</string>
+    <string name="menu_settings">Настройка</string>
+
+    <string name="menu_control">Управление</string>
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+
+</resources>

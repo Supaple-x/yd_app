@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@mipmap/home"
+            android:title="Домой" />-->
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_navigation_network"
+            android:icon="@mipmap/nav_net"
+            android:title="@string/menu_navigation_network" />-->
+
+        <item
+            android:id="@+id/nav_kbk"
+            android:icon="@mipmap/bluetooth"
+            android:title="@string/menu_kbk" />
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_gunner"
+            android:icon="@mipmap/navodchik"
+            android:title="@string/menu_gunner" />-->
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_map_redaction"
+            android:icon="@mipmap/map"
+            android:title="@string/menu_map_redaction" />-->
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_object"
+            android:icon="@mipmap/objects"
+            android:title="@string/menu_object" />-->
+
+        <item
+               android:id="@+id/nav_video"
+               android:icon="@mipmap/cam_red"
+               android:title="@string/menu_video" />
+
+        <item
+            android:id="@+id/nav_wifi"
+            android:icon="@mipmap/a10"
+            android:title="@string/menu_wifi" />
+        <item
+            android:id="@+id/nav_gbl"
+            android:icon="@mipmap/a20"
+            android:title="@string/menu_gbl" />
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_usb"
+            android:icon="@mipmap/usb"
+            android:title="@string/menu_usb" />-->
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_bluetooth"
+            android:icon="@mipmap/bluetooth"
+            android:title="@string/menu_bluetooth" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@mipmap/a46"
+            android:title="@string/menu_settings" />-->
+
+        <item
+            android:id="@+id/nav_map"
+            android:icon="@mipmap/a46"
+            android:title="@string/menu_mapD" />
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_control"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/menu_control" />-->
+        <!-- Это текстовое поле для ввода имени
+        <item
+            android:id="@+id/nav_geooperator"
+            android:icon="@mipmap/map"
+            android:title="@string/menu_geooperator" /> -->
+    </group>
+</menu>

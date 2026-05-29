@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    tools:context=".ui.control.ManualControlFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="0dp">
+
+        <ImageButton
+            android:id="@+id/btnForwardManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:rotation="-90"
+            android:src="@android:drawable/ic_media_play"
+            app:layout_constraintBottom_toTopOf="@+id/btnSettingManualFragment"
+            app:layout_constraintEnd_toStartOf="@+id/btnRightRotationManualFragment"
+            app:layout_constraintStart_toEndOf="@+id/btnLeftRotationManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnRightRotationManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:rotationY="180"
+            android:src="@android:drawable/ic_menu_revert"
+            app:layout_constraintBottom_toTopOf="@+id/btnMoveRightManualFragment"
+            app:layout_constraintEnd_toEndOf="@+id/btnMoveRightManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnBackwardManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:rotation="90"
+            android:src="@android:drawable/ic_media_play"
+            app:layout_constraintEnd_toStartOf="@+id/btnMoveRightManualFragment"
+            app:layout_constraintStart_toEndOf="@+id/btnMoveLeftManualFragment"
+            app:layout_constraintTop_toBottomOf="@+id/btnSettingManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnMoveLeftManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:rotation="180"
+            android:src="@android:drawable/ic_media_play"
+            app:layout_constraintBottom_toTopOf="@+id/btnBackwardManualFragment"
+            app:layout_constraintEnd_toStartOf="@+id/btnSettingManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnClosManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@mipmap/a29"
+            app:layout_constraintBottom_toTopOf="@+id/btnRightRotationManualFragment"
+            app:layout_constraintEnd_toEndOf="@+id/btnRightRotationManualFragment"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnReductionManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:rotation="180"
+            android:src="@android:drawable/ic_menu_upload"
+            app:layout_constraintEnd_toEndOf="@+id/btnMoveRightManualFragment"
+            app:layout_constraintStart_toEndOf="@+id/btnBackwardManualFragment"
+            app:layout_constraintTop_toBottomOf="@+id/btnMoveRightManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnRiseManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:src="@android:drawable/ic_menu_upload"
+            app:layout_constraintEnd_toStartOf="@+id/btnBackwardManualFragment"
+            app:layout_constraintStart_toStartOf="@+id/btnMoveLeftManualFragment"
+            app:layout_constraintTop_toBottomOf="@+id/btnMoveLeftManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnMoveRightManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:src="@android:drawable/ic_media_play"
+            app:layout_constraintBottom_toTopOf="@+id/btnBackwardManualFragment"
+            app:layout_constraintStart_toEndOf="@+id/btnSettingManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnLeftRotationManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#4CAF50"
+            android:src="@android:drawable/ic_menu_revert"
+            app:layout_constraintBottom_toTopOf="@+id/btnMoveLeftManualFragment"
+            app:layout_constraintStart_toStartOf="@+id/btnMoveLeftManualFragment" />
+
+        <ImageButton
+            android:id="@+id/btnSettingManualFragment"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#8BC34A"
+            android:src="@mipmap/a46"
+            app:layout_constraintBottom_toTopOf="@+id/btnBackwardManualFragment"
+            app:layout_constraintEnd_toStartOf="@+id/btnMoveRightManualFragment"
+            app:layout_constraintStart_toEndOf="@+id/btnMoveLeftManualFragment" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

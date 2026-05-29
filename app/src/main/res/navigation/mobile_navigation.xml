@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@+id/nav_home">
+    <!-- Это текстовое поле для ввода имени -->
+
+    <fragment
+        android:id="@+id/nav_gbl"
+        android:name="com.torhristis.astacopter.GBL.GblFragment"
+        android:label="@string/menu_gbl"
+        tools:layout="@layout/fragment_gbl" />
+
+    <fragment
+        android:id="@+id/nav_kbk"
+        android:name="com.torhristis.astacopter.kbk.KBK_Fragment"
+        android:label="@string/menu_kbk"
+        tools:layout="@layout/fragment_kbk" />
+
+    <fragment
+        android:id="@+id/nav_wifi"
+        android:name="com.torhristis.astacopter.wifi.WifiFragment"
+        android:label="@string/menu_wifi"
+        tools:layout="@layout/fragment_wifi" />
+
+
+    <fragment
+        android:id="@+id/nav_map"
+        android:name="com.torhristis.astacopter.mapDouwnlad.MapDouwnladFragment"
+        android:label="@string/menu_mapD"
+        tools:layout="@layout/fragment_map_douwnlad" />
+    <fragment
+        android:id="@+id/nav_video"
+        android:name="com.torhristis.astacopter.video.VideoFragment"
+        android:label="@string/menu_video"
+        tools:layout="@layout/fragment_video" />
+
+</navigation>
